@@ -1,14 +1,29 @@
-# Mind Garden
+# E-commerce Sales Analysis
 
-Welcome to my portfolio. I am Pooja Ameet, a Data Analytics graduate student at MVNU.
+Small Python project using sample data only. This is not real company data.
 
-## Projects
+## Why I made this
+I support e-commerce work with Excel. I clean product and order data. I check totals and trends. This project shows the same work in Python with pandas.
 
-- **Mind Garden** — this repository; a growing collection of my data analytics work and learning.
-- **Data analysis projects** — coming soon.
-- **Data visualization projects** — coming soon.
-- **Coursework projects** — coming soon.
+## What it does
+- Creates a small sample sales table
+- Calculates revenue from orders and price
+- Groups revenue by category and by month
+- Makes two charts
 
-## About
+## Tools
+Python, pandas, matplotlib
 
-I am building skills in data analytics and will add project descriptions, tools used, and results here as each project is completed.
+## How to run
+```bash
+pip install pandas matplotlib
+python analysis.py
+```
+
+## Files
+- `analysis.py` - code
+- `revenue_by_category.png` - chart
+- `monthly_revenue.png` - chart
+
+## What I learned
+Grouping data helps see which category earns more. Monthly view helps see growth over time.
